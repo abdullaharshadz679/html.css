@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah-About</title>
+     <style>
+         body {font-family: Arial; margin:0; padding:0; background:#f8f8f8;}
+        header {background:cornflowerblue; color:#1dcdcd; padding:20px; text-align:center;}
+        nav a {color:white; margin:0 15px; text-decoration:none; font-weight:bold;}
+        nav a:hover {text-decoration:underline;}
+        section {padding:40px;}
+        footer {background:#1e90ff; color:white; padding:20px; text-align:center;}
+        .about-content {display:flex; flex-wrap:wrap; justify-content: center; align-items:center;}
+        .about-text {flex:1; min-width:300px; padding:20px;}
+        .about-img {flex:1; min-width:300px; padding:20px;}
+        .about-img img {width:100%; border-radius:10px;}
+        ul {text-align:left;}
+
+        /* ===== Group Selector ===== */
+        body, h1, p {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ===== Body Background ===== */
+        body {
+            background: linear-gradient(to right, #f9f9f9, #e0f7fa);
+        }
+
+        /* ===== Container using CSS Grid ===== */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+   
+
+        /* ===== Box Model + Class Selector ===== */
+        .box {
+            border: 2px solid #00796b;
+            border-radius: 10px;
+            padding: 20px;
+            background-color: red
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        } /* Transition Properties */
+        
+
+        /* ===== Hover effect using CSS Transition ===== */
+        .box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+        }
+
+        /* ===== ID Selector ===== */
+        #main-title {
+            text-align: center;
+                 
+            text-align: center;
+            color: #00796b;
+            margin-bottom: 30px;}
+        
+
+        /* ===== Text inside boxes ===== */
+        .box h2 {
+            color: #004d40;
+            margin-bottom: 10px;
+        }
+             .box p {
+            color: #333;
+            line-height: 1.6;
+        }
+   
+    </style>
+</head>
+<body>
+    <header>
+   <font color="chocolate"> <h1>Abdullah</h1></font>
+   <nav>
+   <button>   <a href="index.html">Home</a></button>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav></header>
+</header>
+<section id="about-me">
+  <font size="7" color="deeppink"><marquee behaviour="alternate"> <h2>About Me</h2></marquee></font>
+ <center><font size="6" color="green"> <h3 >MY frofile Picture</h3></font></center>
+
+ <font size="5" color="brown"><u><h4>My Description</h4></u></font>
+    <div class="about-content">
+        <div class="about-text">
+           <pre> <font size="3" face="sans-serif"><p>Hi! I'm Abdullah Arshad, a passionate web developer and designer.
+ I specialize in creating responsive websites with clean and modern designs.</p></font>
+            <h3>Skills:</h3>
+            <ul>
+                <li>HTML5, CSS3, JavaScript</li>
+                <li>Responsive Design</li>
+                <li>UI/UX Design</li>
+                <li>Web Application Development</li>
+            </ul></pre>
+        </div>
+        <div class="about-img">
+            <img src="image.png"size 4  alt="Abdullah">
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 Abdullah. All Rights Reserved.
+</footer>
+
+       <h1 id="main-title">About Us</h1>
+
+    <div class="container">
+        <div class="box">
+            <h2>Mission</h2>
+            <p>We want to make simple and useful websites for everyone.</p>
+        </div>
+
+        <div class="box">
+            <h2>Vision</h2>
+            <p>Our goal is to help people learn web design easily and quickly.</p>
+        </div>
+
+        <div class="box">
+            <h2>Team</h2>
+            <p>We have a small team of designers and developers who love creating good websites.</p>
+        </div>
+
+        <div class="box">
+            <h2>Services</h2>
+            <p>We design websites, build simple apps, and teach coding in an easy way.</p>
+        </div>
+          <div class="box">
+            <h2>Contact</h2>
+            <p>You can reach us by email or social media. We are happy to help you!</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Our Simple Website
+    </footer>
+
+
+           
+   
+    
+</body>
+</html>
